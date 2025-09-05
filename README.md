@@ -1,3 +1,28 @@
+Weather App 🌤️
+A modern React weather application using Tailwind CSS for styling and Axios for API requests.
+
+Features:
+
+Real-time weather updates
+
+Responsive design for mobile and desktop
+
+Easy-to-use interface
+
+Tech Stack:
+
+React.js
+
+Tailwind CSS
+
+Axios
+
+HTML & CSS
+
+🔗 Live Demo :https://weather-project-three-sandy.vercel.app/;
+
+#ReactJS #TailwindCSS #Axios #WebApp #FrontendDevelopment #OpenSource #WeatherApp
+
 # React + Vite
 
 This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
